@@ -1,6 +1,4 @@
 [build]
+  base = "WR-Leiloes-automatico"
   publish = "."
   functions = "netlify/functions"
-
-[functions]
-  node_bundler = "esbuild"
