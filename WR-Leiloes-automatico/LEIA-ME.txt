@@ -1,0 +1,13 @@
+WR Leilões — site com atualização automática da lista da Caixa
+
+Arquivos:
+- index.html .......... o site (já traz a lista de 04/12/2026 como reserva)
+- netlify.toml ........ configuração do Netlify
+- netlify/functions ... rotinas que buscam a lista atual da Caixa
+- netlify/lib ......... leitura da planilha e cidades de MG
+
+Depois de publicado:
+- /api/teste ... mostra se o servidor conseguiu baixar a lista da Caixa
+- /api/dados ... lista atual em formato de dados (o site usa sozinho)
+
+Se a Caixa bloquear, o site continua funcionando com a lista que está dentro do index.html.
